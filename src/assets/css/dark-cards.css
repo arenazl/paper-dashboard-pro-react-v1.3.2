@@ -1,0 +1,180 @@
+.dark-card {
+  background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%) !important;
+  border: 1px solid rgba(255, 107, 0, 0.2) !important;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5) !important;
+  transition: all 0.3s ease !important;
+}
+
+.dark-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 40px rgba(255, 107, 0, 0.3) !important;
+  border-color: rgba(255, 107, 0, 0.4) !important;
+}
+
+.dark-card-turquoise {
+  background: linear-gradient(135deg, #0f3443 0%, #1a2f3a 100%) !important;
+  border: 1px solid rgba(64, 224, 208, 0.2) !important;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5) !important;
+}
+
+.dark-card-turquoise:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 40px rgba(64, 224, 208, 0.3) !important;
+  border-color: rgba(64, 224, 208, 0.4) !important;
+}
+
+.dark-card-orange {
+  background: linear-gradient(135deg, #2a1810 0%, #3d2214 100%) !important;
+  border: 1px solid rgba(255, 140, 0, 0.2) !important;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5) !important;
+}
+
+.dark-card-orange:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 40px rgba(255, 140, 0, 0.3) !important;
+  border-color: rgba(255, 140, 0, 0.4) !important;
+}
+
+/* Card Header for dark cards */
+.dark-card .card-header,
+.dark-card-turquoise .card-header,
+.dark-card-orange .card-header {
+  background: transparent !important;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1) !important;
+}
+
+/* Card Title and text colors */
+.dark-card .card-title,
+.dark-card-turquoise .card-title,
+.dark-card-orange .card-title {
+  color: #ffffff !important;
+  font-weight: 600 !important;
+}
+
+.dark-card .card-category,
+.dark-card-turquoise .card-category,
+.dark-card-orange .card-category {
+  color: rgba(255, 255, 255, 0.7) !important;
+}
+
+.dark-card .numbers,
+.dark-card-turquoise .numbers,
+.dark-card-orange .numbers {
+  color: #ff6b00 !important;
+  font-weight: bold !important;
+}
+
+.dark-card-turquoise .numbers {
+  color: #40e0d0 !important;
+}
+
+.dark-card-orange .numbers {
+  color: #ff8c00 !important;
+}
+
+/* Card Footer for dark cards */
+.dark-card .card-footer,
+.dark-card-turquoise .card-footer,
+.dark-card-orange .card-footer {
+  background: transparent !important;
+  border-top: 1px solid rgba(255, 255, 255, 0.1) !important;
+}
+
+.dark-card .card-footer .stats,
+.dark-card-turquoise .card-footer .stats,
+.dark-card-orange .card-footer .stats {
+  color: rgba(255, 255, 255, 0.8) !important;
+}
+
+.dark-card .card-footer .legend,
+.dark-card-turquoise .card-footer .legend,
+.dark-card-orange .card-footer .legend {
+  color: rgba(255, 255, 255, 0.9) !important;
+}
+
+/* Chart text colors for dark cards */
+.dark-card canvas,
+.dark-card-turquoise canvas,
+.dark-card-orange canvas {
+  filter: brightness(1.2) contrast(1.1);
+}
+
+/* Specific accent colors for elements */
+.dark-card .text-warning {
+  color: #ff6b00 !important;
+}
+
+.dark-card-turquoise .text-warning {
+  color: #40e0d0 !important;
+}
+
+.dark-card-orange .text-danger {
+  color: #ff8c00 !important;
+}
+
+.dark-card-turquoise .text-secondary {
+  color: #40e0d0 !important;
+}
+
+/* Badge styling for dark cards */
+.dark-card .badge,
+.dark-card-turquoise .badge,
+.dark-card-orange .badge {
+  background: rgba(255, 255, 255, 0.1) !important;
+  color: #ffffff !important;
+  border: 1px solid rgba(255, 255, 255, 0.2) !important;
+}
+
+/* Icon colors */
+.dark-card .fa-circle.text-warning {
+  color: #ff6b00 !important;
+}
+
+.dark-card-turquoise .fa-circle.text-warning {
+  color: #40e0d0 !important;
+}
+
+.dark-card-orange .fa-circle.text-danger {
+  color: #ff8c00 !important;
+}
+
+.dark-card .fa-circle.text-secondary {
+  color: #888 !important;
+}
+
+/* Animations */
+@keyframes pulse-orange {
+  0% {
+    box-shadow: 0 0 0 0 rgba(255, 107, 0, 0.7);
+  }
+  70% {
+    box-shadow: 0 0 0 10px rgba(255, 107, 0, 0);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgba(255, 107, 0, 0);
+  }
+}
+
+@keyframes pulse-turquoise {
+  0% {
+    box-shadow: 0 0 0 0 rgba(64, 224, 208, 0.7);
+  }
+  70% {
+    box-shadow: 0 0 0 10px rgba(64, 224, 208, 0);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgba(64, 224, 208, 0);
+  }
+}
+
+.dark-card:hover {
+  animation: pulse-orange 1.5s infinite;
+}
+
+.dark-card-turquoise:hover {
+  animation: pulse-turquoise 1.5s infinite;
+}
+
+.dark-card-orange:hover {
+  animation: pulse-orange 1.5s infinite;
+}

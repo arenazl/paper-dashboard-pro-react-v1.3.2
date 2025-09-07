@@ -1,0 +1,126 @@
+/* Performance Optimizations for Animations */
+
+/* Enable hardware acceleration for all transitions */
+* {
+  -webkit-transform: translateZ(0);
+  -webkit-backface-visibility: hidden;
+  -webkit-perspective: 1000;
+}
+
+/* Optimize sidebar animations */
+.sidebar,
+.sidebar-wrapper {
+  will-change: transform;
+  transform: translateZ(0);
+}
+
+/* Optimize navbar animations */
+.navbar {
+  will-change: transform, opacity;
+  transform: translateZ(0);
+}
+
+/* Optimize modal and dropdown animations */
+.modal,
+.dropdown-menu,
+.collapse {
+  will-change: transform, opacity;
+  transform: translateZ(0);
+}
+
+/* Optimize card animations */
+.card {
+  will-change: transform, box-shadow;
+  transform: translateZ(0);
+}
+
+/* Smooth scrolling with GPU acceleration */
+.main-panel,
+.sidebar-wrapper {
+  -webkit-overflow-scrolling: touch;
+  scroll-behavior: smooth;
+}
+
+/* Reduce animation duration for snappier feel */
+.sidebar-wrapper .nav li > a,
+.navbar .navbar-nav > li > a,
+.btn,
+.card {
+  transition-duration: 0.2s !important;
+}
+
+/* Optimize hover effects */
+.btn:hover,
+.card:hover,
+.nav li > a:hover {
+  transition-duration: 0.15s !important;
+}
+
+/* Disable animations on low-performance devices */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Optimize color palette animations */
+.color-palette-toggle,
+.color-palette-panel,
+.theme-option {
+  will-change: transform, opacity;
+  transform: translateZ(0);
+}
+
+/* Optimize perfect scrollbar */
+.ps {
+  will-change: scroll-position;
+}
+
+/* Reduce paint areas for frequently updated elements */
+.notification,
+.alert,
+.badge {
+  will-change: transform, opacity;
+  contain: layout style paint;
+}
+
+/* Optimize chart animations */
+canvas {
+  will-change: transform;
+  image-rendering: -webkit-optimize-contrast;
+  image-rendering: crisp-edges;
+}
+
+/* Optimize input field focus animations */
+.form-control:focus,
+.form-select:focus {
+  transition: border-color 0.15s ease-in-out, box-shadow 0.15s ease-in-out;
+}
+
+/* Enable GPU acceleration for transforms */
+.sidebar.minimized,
+.sidebar.expanded,
+.collapse.show,
+.collapsing {
+  transform: translate3d(0, 0, 0);
+  backface-visibility: hidden;
+  perspective: 1000px;
+}
+
+/* Optimize React component transitions */
+[data-react-component] {
+  will-change: contents;
+}
+
+/* Reduce repaints for fixed elements */
+.fixed-top,
+.fixed-bottom,
+.color-palette-toggle {
+  transform: translateZ(0);
+  will-change: transform;
+}

@@ -1,0 +1,253 @@
+/* Floating Button */
+.color-palette-toggle {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  width: 56px;
+  height: 56px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  box-shadow: 0 4px 15px rgba(102, 126, 234, 0.4);
+  transition: all 0.3s ease;
+  z-index: 99999;
+}
+
+.color-palette-toggle:hover {
+  transform: scale(1.1);
+  box-shadow: 0 6px 20px rgba(102, 126, 234, 0.5);
+}
+
+.color-palette-toggle.open {
+  transform: rotate(360deg) scale(1);
+  background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+}
+
+.color-palette-icon {
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+  0% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.05);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+/* Palette Panel */
+.color-palette-panel {
+  position: fixed;
+  bottom: 100px;
+  right: 30px;
+  width: 280px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.15);
+  transform: translateX(400px);
+  transition: transform 0.3s ease;
+  z-index: 9999;
+  overflow: hidden;
+  max-height: 80vh;
+}
+
+.color-palette-panel.open {
+  transform: translateX(0);
+}
+
+.color-palette-header {
+  padding: 15px 20px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.color-palette-header h3 {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.close-btn {
+  background: none;
+  border: none;
+  color: white;
+  font-size: 24px;
+  cursor: pointer;
+  padding: 0;
+  width: 24px;
+  height: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 4px;
+  transition: background-color 0.2s;
+}
+
+.close-btn:hover {
+  background-color: rgba(255, 255, 255, 0.2);
+}
+
+.color-palette-options {
+  padding: 15px;
+  max-height: 400px;
+  overflow-y: auto;
+}
+
+.theme-option {
+  display: flex;
+  align-items: center;
+  padding: 12px;
+  margin-bottom: 8px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  border: 2px solid transparent;
+}
+
+.theme-option:hover {
+  background-color: #f8f9fa;
+  transform: translateX(5px);
+}
+
+.theme-option.selected {
+  background-color: #f0f3ff;
+  border-color: #667eea;
+}
+
+.theme-preview {
+  display: flex;
+  gap: 4px;
+  margin-right: 12px;
+}
+
+.color-dot {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  border: 2px solid white;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.theme-name {
+  font-size: 14px;
+  font-weight: 500;
+  color: #333;
+}
+
+/* Dark mode adjustments */
+.sidebar.dark-mode {
+  color: #ffffff !important;
+}
+
+.sidebar.dark-mode .nav li > a {
+  color: #ffffff !important;
+  opacity: 0.8;
+}
+
+.sidebar.dark-mode .nav li > a:hover {
+  opacity: 1;
+}
+
+.sidebar.dark-mode .nav li.active > a {
+  opacity: 1;
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+.navbar.dark-mode {
+  color: #ffffff !important;
+}
+
+.navbar.dark-mode .navbar-brand,
+.navbar.dark-mode .navbar-nav .nav-link {
+  color: #ffffff !important;
+}
+
+/* Mobile responsive */
+@media (max-width: 768px) {
+  .color-palette-toggle {
+    bottom: 20px;
+    right: 20px;
+    width: 48px;
+    height: 48px;
+  }
+  
+  .color-palette-panel {
+    width: 260px;
+    right: 20px;
+    bottom: 80px;
+  }
+}
+
+/* Scrollbar styling for the palette */
+.color-palette-options::-webkit-scrollbar {
+  width: 6px;
+}
+
+.color-palette-options::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-radius: 10px;
+}
+
+.color-palette-options::-webkit-scrollbar-thumb {
+  background: #888;
+  border-radius: 10px;
+}
+
+.color-palette-options::-webkit-scrollbar-thumb:hover {
+  background: #555;
+}
+
+/* Theme classes */
+body.theme-dark {
+  background-color: #1a1a2e !important;
+}
+
+body.theme-ocean {
+  background-color: #E8F4FD !important;
+}
+
+body.theme-sunset {
+  background-color: #FFF5F5 !important;
+}
+
+body.theme-forest {
+  background-color: #F0F7F4 !important;
+}
+
+body.theme-purple {
+  background-color: #FAF5FF !important;
+}
+
+.sidebar.theme-dark {
+  background-color: #0f3460 !important;
+}
+
+.sidebar.theme-ocean {
+  background-color: #FFFFFF !important;
+}
+
+.sidebar.theme-sunset {
+  background-color: #FFFFFF !important;
+}
+
+.sidebar.theme-forest {
+  background-color: #FFFFFF !important;
+}
+
+.sidebar.theme-purple {
+  background-color: #FFFFFF !important;
+}
