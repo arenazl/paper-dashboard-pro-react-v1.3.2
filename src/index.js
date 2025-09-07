@@ -26,6 +26,7 @@ import "assets/scss/paper-dashboard.scss?v=1.3.1";
 import "assets/demo/demo.css";
 import "perfect-scrollbar/css/perfect-scrollbar.css";
 import "assets/css/performance-optimizations.css";
+import "assets/css/dark-cards.css";
 
 const root = ReactDOM.createRoot(document.getElementById("root"));
 root.render(

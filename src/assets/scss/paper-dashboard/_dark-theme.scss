@@ -1,0 +1,131 @@
+/* Theme classes */
+/* Dark Theme */
+body.theme-dark {
+  background-color: $dark-theme-background;
+  color: $dark-theme-text; /* Light text on dark background */
+}
+
+.sidebar.theme-dark {
+  background-color: $dark-theme-sidebar;
+  color: $dark-theme-sidebar-text;
+}
+
+.main-content.theme-dark {
+  background-color: $dark-theme-main-content;
+  color: $dark-theme-text;
+}
+
+.theme-dark .accent-color {
+  color: $dark-theme-accent; /* Accent for links, buttons, etc. */
+}
+
+/* Additional dark theme utility classes */
+.theme-dark .card {
+  background-color: rgba($dark-theme-sidebar, 0.3);
+  border: 1px solid rgba($dark-theme-text, 0.1);
+  color: $dark-theme-text;
+}
+
+.theme-dark .navbar {
+  background-color: $dark-theme-sidebar !important;
+  border-bottom: 1px solid rgba($dark-theme-text, 0.1);
+}
+
+.theme-dark .form-control {
+  background-color: rgba($dark-theme-text, 0.1);
+  border-color: rgba($dark-theme-text, 0.2);
+  color: $dark-theme-text;
+
+  &:focus {
+    background-color: rgba($dark-theme-text, 0.15);
+    border-color: $dark-theme-accent;
+    color: $dark-theme-text;
+    box-shadow: 0 0 0 0.2rem rgba($dark-theme-accent, 0.25);
+  }
+
+  &::placeholder {
+    color: rgba($dark-theme-text, 0.6);
+  }
+}
+
+.theme-dark .btn-primary {
+  background-color: $dark-theme-accent;
+  border-color: $dark-theme-accent;
+
+  &:hover {
+    background-color: darken($dark-theme-accent, 10%);
+    border-color: darken($dark-theme-accent, 10%);
+  }
+}
+
+/* Sidebar specific dark theme styling */
+.sidebar.theme-dark {
+  .logo {
+    .simple-text {
+      color: $dark-theme-sidebar-text;
+    }
+  }
+
+  .nav {
+    li {
+      a {
+        color: rgba($dark-theme-sidebar-text, 0.8);
+        
+        &:hover {
+          color: $dark-theme-sidebar-text;
+          background-color: rgba($dark-theme-accent, 0.1);
+        }
+        
+        &.active {
+          color: $dark-theme-accent;
+          background-color: rgba($dark-theme-accent, 0.2);
+        }
+      }
+    }
+  }
+}
+
+/* Content area dark theme */
+.theme-dark .content {
+  background-color: $dark-theme-main-content;
+}
+
+/* Tables dark theme */
+.theme-dark .table {
+  color: $dark-theme-text;
+  
+  th {
+    border-color: rgba($dark-theme-text, 0.2);
+    color: $dark-theme-text;
+  }
+  
+  td {
+    border-color: rgba($dark-theme-text, 0.1);
+  }
+}
+
+/* Modal dark theme */
+.theme-dark .modal-content {
+  background-color: $dark-theme-sidebar;
+  color: $dark-theme-text;
+  
+  .modal-header {
+    border-color: rgba($dark-theme-text, 0.2);
+  }
+  
+  .modal-footer {
+    border-color: rgba($dark-theme-text, 0.2);
+  }
+}
+
+/* Buttons secondary styling */
+.theme-dark .btn-secondary {
+  background-color: rgba($dark-theme-text, 0.2);
+  border-color: rgba($dark-theme-text, 0.3);
+  color: $dark-theme-text;
+
+  &:hover {
+    background-color: rgba($dark-theme-text, 0.3);
+    border-color: rgba($dark-theme-text, 0.4);
+  }
+}

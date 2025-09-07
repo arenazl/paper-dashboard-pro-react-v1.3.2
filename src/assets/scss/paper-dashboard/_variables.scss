@@ -51,7 +51,7 @@ $opacity-2:                  rgba(255,255,255, .2) !default;
 $transparent-bg:             transparent !default;
 $dark-background:            #555555 !default;
 
-$gray-input-bg:              #fffcf5 !default;
+$gray-input-bg:              #f1f5f9 !default;
 $danger-input-bg:            #FFC0A4 !default;
 $success-input-bg:           #ABF3CB !default;
 $other-medium-gray:          #A49E93 !default;
@@ -64,33 +64,33 @@ $default-bg:                 #66615B !default;
 $default-states-color:       #403D39 !default;
 
 $smoke-bg:                   #F5F5F5 !default;
-$pale-bg:                    #FFFCF5 !default;
-$medium-pale-bg:             #F1EAE0 !default;
-$default-body-bg:                 #f4f3ef !default;
+$pale-bg:                    #ffffff !default;
+$medium-pale-bg:             #f1f5f9 !default;
+$default-body-bg:                 #f8fafc !default;
 
-$primary-color:              #51cbce !default;
+$primary-color:              #6366f1 !default;
 $primary-states-color:       darken($primary-color, 10%) !default;
 
-$success-color:              #6bd098 !default;
+$success-color:              #10b981 !default;
 $success-states-color:       darken($success-color, 10%) !default;
 
-$info-color:                 #51bcda !default;
+$info-color:                 #3b82f6 !default;
 $info-states-color:          darken($info-color, 10%) !default;
 
-$warning-color:              #fbc658 !default;
+$warning-color:              #f59e0b !default;
 $warning-states-color:       darken($warning-color, 10%) !default;
 
-$danger-color:               #ef8157 !default;
+$danger-color:               #ef4444 !default;
 $danger-states-color:        darken($danger-color, 8%) !default;
 
 $link-disabled-color:        #666666 !default;
 
-$purple-color:               #c178c1 !default;
+$purple-color:               #8b5cf6 !default;
 $purple-states-color:        darken($purple-color, 8%) !default;
 
 $medium-pale-bg:             #F1EAE0 !default;
 
-$brown-color:                #dcb285 !default;
+$brown-color:                #a855f7 !default;
 $default-color-opacity:      rgba(182, 182, 182, .6) !default;
 $primary-color-opacity:      rgba(249, 99, 50, .3) !default;
 $success-color-opacity:      rgba(24, 206, 15, .3) !default;
@@ -98,13 +98,13 @@ $info-color-opacity:         rgba(44, 168, 255, .3) !default;
 $warning-color-opacity:      rgba(255, 178, 54, .3) !default;
 $danger-color-opacity:       rgba(255, 54, 54, .3) !default;
 
-$new-blue:            #1DC7EA;
-$new-purple:          #9368E9;
-$new-red:             #FB404B;
-$new-green:           #87CB16;
-$new-orange:          #FFA534;
-$new-dark-blue:       #1F77D0;
-$new-black:           #5e5e5e;
+$new-blue:            #3b82f6;
+$new-purple:          #8b5cf6;
+$new-red:             #ef4444;
+$new-green:           #10b981;
+$new-orange:          #f59e0b;
+$new-dark-blue:       #1e40af;
+$new-black:           #374151;
 
 $orange-color:               #f96332 !default;
 $color-red-error: rgb(185, 74, 72) !default;
@@ -161,29 +161,29 @@ $border-radius-extreme:         12px !default;
 $card-black-color:          #252422 !default;
 $card-muted-color:          #ccc5b9 !default;
 
-$card-background-blue:      #b8d8d8 !default;
-$card-font-blue:            #506568 !default;
-$card-subtitle-blue:        #7a9e9f !default;
+$card-background-blue:      #dbeafe !default;
+$card-font-blue:            #1e40af !default;
+$card-subtitle-blue:        #3b82f6 !default;
 
-$card-background-green:      #d5e5a3 !default;
-$card-font-green:            #60773d !default;
-$card-subtitle-green:        #92ac56 !default;
+$card-background-green:      #dcfce7 !default;
+$card-font-green:            #166534 !default;
+$card-subtitle-green:        #16a34a !default;
 
-$card-background-yellow:      #ffe28c !default;
-$card-font-yellow:            #b25825 !default;
-$card-subtitle-yellow:        #d88715 !default;
+$card-background-yellow:      #fef3c7 !default;
+$card-font-yellow:            #92400e !default;
+$card-subtitle-yellow:        #d97706 !default;
 
-$card-background-brown:      #d6c1ab !default;
-$card-font-brown:            #75442e !default;
-$card-subtitle-brown:        #a47e65 !default;
+$card-background-brown:      #f3e8ff !default;
+$card-font-brown:            #6b21a8 !default;
+$card-subtitle-brown:        #9333ea !default;
 
-$card-background-purple:      #baa9ba !default;
-$card-font-purple:            #3a283d !default;
-$card-subtitle-purple:        #5a283d !default;
+$card-background-purple:      #fae8ff !default;
+$card-font-purple:            #7c2d92 !default;
+$card-subtitle-purple:        #a21caf !default;
 
-$card-background-orange:      #ff8f5e !default;
-$card-font-orange:            #772510 !default;
-$card-subtitle-orange:        #e95e37 !default;
+$card-background-orange:      #fed7aa !default;
+$card-font-orange:            #c2410c !default;
+$card-subtitle-orange:        #ea580c !default;
 
 
 
@@ -402,3 +402,11 @@ $social-behance-state-color:       lighten(#1769ff, 6%) !default;
 $input-color-placeholder: #999 !default;
 
 $zindex-select-dropdown: 1060 !default; // must be higher than a modal background (1050)
+
+// Dark Theme Colors
+$dark-theme-background:        #1a1a2e !default;
+$dark-theme-text:              #e9e9e9 !default;
+$dark-theme-sidebar:           #0f3460 !default;
+$dark-theme-sidebar-text:      #ffffff !default;
+$dark-theme-main-content:      #1a1a2e !default;
+$dark-theme-accent:            #e94560 !default;

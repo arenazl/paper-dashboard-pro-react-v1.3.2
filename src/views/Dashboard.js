@@ -752,10 +752,14 @@ function Dashboard() {
             </Card>
           </Col>
           <Col md="3">
-            <Card className="dark-card-turquoise">
-              <CardHeader>
-                <CardTitle>New Visitators</CardTitle>
-                <p className="card-category">Out Of Total Number</p>
+            <Card style={{
+              background: 'linear-gradient(135deg, #0f3443 0%, #1a2f3a 100%)',
+              border: '1px solid rgba(64, 224, 208, 0.3)',
+              boxShadow: '0 10px 30px rgba(0, 0, 0, 0.5)'
+            }}>
+              <CardHeader style={{ background: 'transparent', borderBottom: '1px solid rgba(255, 255, 255, 0.1)' }}>
+                <CardTitle style={{ color: '#ffffff', fontWeight: 600 }}>New Visitators</CardTitle>
+                <p className="card-category" style={{ color: 'rgba(255, 255, 255, 0.7)' }}>Out Of Total Number</p>
               </CardHeader>
               <CardBody style={{ height: "253px" }}>
                 <Doughnut
@@ -766,13 +770,13 @@ function Dashboard() {
                   width={456}
                 />
               </CardBody>
-              <CardFooter>
-                <div className="legend">
-                  <i className="fa fa-circle text-warning" />
+              <CardFooter style={{ background: 'transparent', borderTop: '1px solid rgba(255, 255, 255, 0.1)' }}>
+                <div className="legend" style={{ color: 'rgba(255, 255, 255, 0.9)' }}>
+                  <i className="fa fa-circle" style={{ color: '#40e0d0' }} />
                   Visited
                 </div>
-                <hr />
-                <div className="stats">
+                <hr style={{ borderColor: 'rgba(255, 255, 255, 0.1)' }} />
+                <div className="stats" style={{ color: 'rgba(255, 255, 255, 0.8)' }}>
                   <i className="fa fa-check" />
                   Campaign sent 2 days ago
                 </div>
@@ -780,10 +784,14 @@ function Dashboard() {
             </Card>
           </Col>
           <Col md="3">
-            <Card className="dark-card-orange">
-              <CardHeader>
-                <CardTitle>Orders</CardTitle>
-                <p className="card-category">Total number</p>
+            <Card style={{
+              background: 'linear-gradient(135deg, #2a1810 0%, #3d2214 100%)',
+              border: '1px solid rgba(255, 140, 0, 0.3)',
+              boxShadow: '0 10px 30px rgba(0, 0, 0, 0.5)'
+            }}>
+              <CardHeader style={{ background: 'transparent', borderBottom: '1px solid rgba(255, 255, 255, 0.1)' }}>
+                <CardTitle style={{ color: '#ffffff', fontWeight: 600 }}>Orders</CardTitle>
+                <p className="card-category" style={{ color: 'rgba(255, 255, 255, 0.7)' }}>Total number</p>
               </CardHeader>
               <CardBody style={{ height: "253px" }}>
                 <Doughnut
@@ -794,13 +802,13 @@ function Dashboard() {
                   width={456}
                 />
               </CardBody>
-              <CardFooter>
-                <div className="legend">
-                  <i className="fa fa-circle text-danger" />
+              <CardFooter style={{ background: 'transparent', borderTop: '1px solid rgba(255, 255, 255, 0.1)' }}>
+                <div className="legend" style={{ color: 'rgba(255, 255, 255, 0.9)' }}>
+                  <i className="fa fa-circle" style={{ color: '#ff8c00' }} />
                   Completed
                 </div>
-                <hr />
-                <div className="stats">
+                <hr style={{ borderColor: 'rgba(255, 255, 255, 0.1)' }} />
+                <div className="stats" style={{ color: 'rgba(255, 255, 255, 0.8)' }}>
                   <i className="fa fa-clock-o" />
                   Updated 3 minutes ago
                 </div>
@@ -808,10 +816,14 @@ function Dashboard() {
             </Card>
           </Col>
           <Col md="3">
-            <Card className="dark-card">
-              <CardHeader>
-                <CardTitle>Subscriptions</CardTitle>
-                <p className="card-category">Our Users</p>
+            <Card style={{
+              background: 'linear-gradient(135deg, #1a1a2e 0%, #16213e 100%)',
+              border: '1px solid rgba(255, 107, 0, 0.3)',
+              boxShadow: '0 10px 30px rgba(0, 0, 0, 0.5)'
+            }}>
+              <CardHeader style={{ background: 'transparent', borderBottom: '1px solid rgba(255, 255, 255, 0.1)' }}>
+                <CardTitle style={{ color: '#ffffff', fontWeight: 600 }}>Subscriptions</CardTitle>
+                <p className="card-category" style={{ color: 'rgba(255, 255, 255, 0.7)' }}>Our Users</p>
               </CardHeader>
               <CardBody style={{ height: "253px" }}>
                 <Doughnut
@@ -822,13 +834,13 @@ function Dashboard() {
                   width={456}
                 />
               </CardBody>
-              <CardFooter>
-                <div className="legend">
-                  <i className="fa fa-circle text-secondary" />
+              <CardFooter style={{ background: 'transparent', borderTop: '1px solid rgba(255, 255, 255, 0.1)' }}>
+                <div className="legend" style={{ color: 'rgba(255, 255, 255, 0.9)' }}>
+                  <i className="fa fa-circle" style={{ color: '#ff6b00' }} />
                   Ended
                 </div>
-                <hr />
-                <div className="stats">
+                <hr style={{ borderColor: 'rgba(255, 255, 255, 0.1)' }} />
+                <div className="stats" style={{ color: 'rgba(255, 255, 255, 0.8)' }}>
                   <i className="fa fa-history" />
                   Total users
                 </div>

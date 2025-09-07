@@ -35,6 +35,7 @@ function Admin(props) {
   const [backgroundColor, setBackgroundColor] = React.useState("black");
   const [activeColor, setActiveColor] = React.useState("info");
   const [sidebarMini, setSidebarMini] = React.useState(false);
+  const [isDarkTheme, setIsDarkTheme] = React.useState(true);
   const mainPanel = React.useRef();
   React.useEffect(() => {
     if (navigator.platform.indexOf("Win") > -1) {
@@ -55,6 +56,14 @@ function Admin(props) {
     document.scrollingElement.scrollTop = 0;
     mainPanel.current.scrollTop = 0;
   }, [location]);
+  
+  React.useEffect(() => {
+    if (isDarkTheme) {
+      document.body.classList.add("theme-dark");
+    } else {
+      document.body.classList.remove("theme-dark");
+    }
+  }, [isDarkTheme]);
   const getRoutes = (routes) => {
     return routes.map((prop, key) => {
       if (prop.collapse) {
@@ -90,8 +99,9 @@ function Admin(props) {
         routes={routes}
         bgColor={backgroundColor}
         activeColor={activeColor}
+        className={isDarkTheme ? "theme-dark" : ""}
       />
-      <div className="main-panel" ref={mainPanel}>
+      <div className={`main-panel ${isDarkTheme ? "theme-dark" : ""}`} ref={mainPanel}>
         <AdminNavbar {...location} handleMiniClick={handleMiniClick} />
         <Routes>{getRoutes(routes)}</Routes>
         {
