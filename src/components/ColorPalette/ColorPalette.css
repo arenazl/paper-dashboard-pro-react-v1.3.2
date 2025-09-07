@@ -38,9 +38,11 @@
   0% {
     transform: scale(1);
   }
+
   50% {
     transform: scale(1.05);
   }
+
   100% {
     transform: scale(1);
   }
@@ -153,16 +155,16 @@
   color: #ffffff !important;
 }
 
-.sidebar.dark-mode .nav li > a {
+.sidebar.dark-mode .nav li>a {
   color: #ffffff !important;
   opacity: 0.8;
 }
 
-.sidebar.dark-mode .nav li > a:hover {
+.sidebar.dark-mode .nav li>a:hover {
   opacity: 1;
 }
 
-.sidebar.dark-mode .nav li.active > a {
+.sidebar.dark-mode .nav li.active>a {
   opacity: 1;
   background-color: rgba(255, 255, 255, 0.1);
 }
@@ -184,7 +186,7 @@
     width: 48px;
     height: 48px;
   }
-  
+
   .color-palette-panel {
     width: 260px;
     right: 20px;
@@ -212,42 +214,105 @@
 }
 
 /* Theme classes */
+/* Dark Theme */
 body.theme-dark {
-  background-color: #1a1a2e !important;
-}
-
-body.theme-ocean {
-  background-color: #E8F4FD !important;
-}
-
-body.theme-sunset {
-  background-color: #FFF5F5 !important;
-}
-
-body.theme-forest {
-  background-color: #F0F7F4 !important;
-}
-
-body.theme-purple {
-  background-color: #FAF5FF !important;
+  background-color: #1a1a2e;
+  color: #e9e9e9;
+  /* Light text on dark background */
 }
 
 .sidebar.theme-dark {
-  background-color: #0f3460 !important;
+  background-color: #0f3460;
+  color: #ffffff;
+}
+
+.main-content.theme-dark {
+  background-color: #1a1a2e;
+  color: #e9e9e9;
+}
+
+.theme-dark .accent-color {
+  color: #e94560;
+  /* Accent for links, buttons, etc. */
+}
+
+/* Ocean Theme */
+body.theme-ocean {
+  background-color: #e8f4fd;
+  color: #333333;
+  /* Dark text on light background */
 }
 
 .sidebar.theme-ocean {
-  background-color: #FFFFFF !important;
+  background-color: #ffffff;
+  color: #333333;
+}
+
+.main-content.theme-ocean {
+  background-color: #ffffff;
+  color: #333333;
+}
+
+.theme-ocean .accent-color {
+  color: #0496ff;
+}
+
+/* Sunset Theme */
+body.theme-sunset {
+  background-color: #fff5f5;
+  color: #333333;
 }
 
 .sidebar.theme-sunset {
-  background-color: #FFFFFF !important;
+  background-color: #ffffff;
+  color: #333333;
+}
+
+.main-content.theme-sunset {
+  background-color: #ffffff;
+  color: #333333;
+}
+
+.theme-sunset .accent-color {
+  color: #ff6b6b;
+}
+
+/* Forest Theme */
+body.theme-forest {
+  background-color: #f0f7f4;
+  color: #333333;
 }
 
 .sidebar.theme-forest {
-  background-color: #FFFFFF !important;
+  background-color: #ffffff;
+  color: #333333;
+}
+
+.main-content.theme-forest {
+  background-color: #ffffff;
+  color: #333333;
+}
+
+.theme-forest .accent-color {
+  color: #2d6a4f;
+}
+
+/* Royal Purple Theme */
+body.theme-purple {
+  background-color: #faf5ff;
+  color: #333333;
 }
 
 .sidebar.theme-purple {
-  background-color: #FFFFFF !important;
+  background-color: #ffffff;
+  color: #333333;
+}
+
+.main-content.theme-purple {
+  background-color: #ffffff;
+  color: #333333;
+}
+
+.theme-purple .accent-color {
+  color: #7209b7;
 }
