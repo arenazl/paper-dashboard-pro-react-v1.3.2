@@ -29,7 +29,7 @@
   "bugs": {
     "url": "https://github.com/creativetimofficial/ct-paper-dashboard-pro-react/issues"
   },
-  "homepage": "https://demos.creative-tim.com/paper-dashboard-pro-react/#/",
+  "homepage": "./",
   "dependencies": {
     "bootstrap": "^5.3.8",
     "chart.js": "3.9.1",
